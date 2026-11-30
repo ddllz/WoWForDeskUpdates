@@ -1,18 +1,16 @@
 {
  "format": 1,
  "channel": "beta",
- "issued": 1796067233,
+ "issued": 1796069927,
  "app": {
-  "version": "0.6.22",
-  "file": "app-0.6.22.wfd",
-  "sha256": "3b314af619cca321c0885c2acd4d28d3f0fcf147a38b28fcccb7c0a4c5e71999",
-  "size": 7120984,
+  "version": "0.6.23",
+  "file": "app-0.6.23.wfd",
+  "sha256": "21c6e7ca4385e3a367f85594aba5cb9871f3ca9e27db1d9f39c7f067adfab155",
+  "size": 7123848,
   "rollout": 1.0,
   "min_shell": 1,
   "notes": [
-   "Much less writing to your disk. Every time the game saved (a /reload, a logout) the app wrote about 63 MB into its database, even when nothing had changed; now it writes only what changed, about half a megabyte in that case.",
-   "The prices file sent to the game is written only when the prices changed, and the item tooltip cache is saved less often.",
-   "A price site that answers \"not found\" is left alone for a week instead of being asked every 30 minutes."
+   "Rotation advice checked against a real hour of play: mana is now read right from this game's combat log, a mob that hits you before you turn to it no longer counts as your idle time, only the damage over time your rotation keeps up is asked for, and a cooldown is judged by mob, not by a pull of several mobs."
   ]
  },
  "revoked": []
