@@ -1,18 +1,18 @@
 {
  "format": 1,
  "channel": "stable",
- "issued": 1796064782,
+ "issued": 1796067225,
  "app": {
-  "version": "0.6.21",
-  "file": "app-0.6.21.wfd",
-  "sha256": "7e8b4d71a62a30fc7141ef667599d626714c11a250fdb7836b7257af5d8413fb",
-  "size": 7106148,
+  "version": "0.6.22",
+  "file": "app-0.6.22.wfd",
+  "sha256": "3b314af619cca321c0885c2acd4d28d3f0fcf147a38b28fcccb7c0a4c5e71999",
+  "size": 7120984,
   "rollout": 1.0,
   "min_shell": 1,
   "notes": [
-   "The first piece of rotation advice. The addon can now turn on the game's own combat log: Tools page, \"Record the combat log in dungeons and raids\" or \"... everywhere\" (for farming), or `/wfd log world`. Both are off unless you turn them on: the file grows by some megabytes an hour. A log you started yourself with /combatlog is never stopped.",
-   "The app reads that file and says where your rotation loses damage: time standing idle in fights, damage over time missing on mobs, cooldowns left unused in long fights, Mind Flay cut short, Shadow Word: Death hitting you, Auto Shot breaking off. For now it runs from the command line (`python -m app rotation`); a page for it comes once real logs are in.",
-   "Auction prices saved by another auction addon are read again: its newest version stores them in parts, and the app skipped those and took no prices from it."
+   "Much less writing to your disk. Every time the game saved (a /reload, a logout) the app wrote about 63 MB into its database, even when nothing had changed; now it writes only what changed, about half a megabyte in that case.",
+   "The prices file sent to the game is written only when the prices changed, and the item tooltip cache is saved less often.",
+   "A price site that answers \"not found\" is left alone for a week instead of being asked every 30 minutes."
   ]
  },
  "revoked": []
