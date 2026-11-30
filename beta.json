@@ -1,17 +1,18 @@
 {
  "format": 1,
  "channel": "beta",
- "issued": 1795796168,
+ "issued": 1796064793,
  "app": {
-  "version": "0.6.20",
-  "file": "app-0.6.20.wfd",
-  "sha256": "14acf98ed28feb8f91d52c466090b21f4b26743a40e515e0dcf95f927f81228b",
-  "size": 6992759,
+  "version": "0.6.21",
+  "file": "app-0.6.21.wfd",
+  "sha256": "7e8b4d71a62a30fc7141ef667599d626714c11a250fdb7836b7257af5d8413fb",
+  "size": 7106148,
   "rollout": 1.0,
   "min_shell": 1,
   "notes": [
-   "Pages open faster. A page you have opened is shown at once when you come back to it: its numbers are kept until a new scan arrives or you save something, and after a scan the pages you opened lately are worked out again behind the scenes. Before, the gear summary took about 4 seconds on every click, the plan about 4, Invest about 2.",
-   "The first opening after a scan is shorter too: the first page 12 seconds before, about 2 now; a walk through every page 43 seconds before, 12 now."
+   "The first piece of rotation advice. The addon can now turn on the game's own combat log: Tools page, \"Record the combat log in dungeons and raids\" or \"... everywhere\" (for farming), or `/wfd log world`. Both are off unless you turn them on: the file grows by some megabytes an hour. A log you started yourself with /combatlog is never stopped.",
+   "The app reads that file and says where your rotation loses damage: time standing idle in fights, damage over time missing on mobs, cooldowns left unused in long fights, Mind Flay cut short, Shadow Word: Death hitting you, Auto Shot breaking off. For now it runs from the command line (`python -m app rotation`); a page for it comes once real logs are in.",
+   "Auction prices saved by another auction addon are read again: its newest version stores them in parts, and the app skipped those and took no prices from it."
   ]
  },
  "revoked": []
