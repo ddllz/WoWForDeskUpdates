@@ -1,16 +1,21 @@
 {
  "format": 1,
  "channel": "beta",
- "issued": 1796211654,
+ "issued": 1796253082,
  "app": {
-  "version": "0.6.24",
-  "file": "app-0.6.24.wfd",
-  "sha256": "3a2a6f1b5c06cc240bf6b83955ac266250c9db2bcc3892091244bba90261ca8e",
-  "size": 7124960,
+  "version": "0.6.25",
+  "file": "app-0.6.25.wfd",
+  "sha256": "83bda6813510bc45c7567f06a8cb699914b9e13014fa83ee8f01d992516d5078",
+  "size": 7126497,
   "rollout": 1.0,
   "min_shell": 1,
   "notes": [
-   "Fixed: the Home page said \"The page could not be drawn\", and no tasks reached the game, when the best farm spot was a mob the app knows only from your own kills (no map of where it lives). Such a spot is now shown without coordinates and without a Map button."
+   "A scan that failed half way no longer blocks every later scan until a /reload; the reason is said in the chat.",
+   "Pressing Full scan again within 15 minutes of a request no longer asks the server again (another request may only push the server's 15-minute window further); the chat says when to press again.",
+   "The app waits two minutes for the server's answer instead of one, and still takes a later answer while the auction house is open.",
+   "After a scan earlier in the session, a request that got no answer could save the old list again as a new scan. Fixed.",
+   "An empty answer from the server is now said in the chat.",
+   "New command /wfd scanlog: what happened to the last scans (request, answer, how many auctions, why it failed)."
   ]
  },
  "revoked": []
