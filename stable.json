@@ -1,16 +1,16 @@
 {
  "format": 1,
  "channel": "stable",
- "issued": 1796069927,
+ "issued": 1796211646,
  "app": {
-  "version": "0.6.23",
-  "file": "app-0.6.23.wfd",
-  "sha256": "21c6e7ca4385e3a367f85594aba5cb9871f3ca9e27db1d9f39c7f067adfab155",
-  "size": 7123848,
+  "version": "0.6.24",
+  "file": "app-0.6.24.wfd",
+  "sha256": "3a2a6f1b5c06cc240bf6b83955ac266250c9db2bcc3892091244bba90261ca8e",
+  "size": 7124960,
   "rollout": 1.0,
   "min_shell": 1,
   "notes": [
-   "Rotation advice checked against a real hour of play: mana is now read right from this game's combat log, a mob that hits you before you turn to it no longer counts as your idle time, only the damage over time your rotation keeps up is asked for, and a cooldown is judged by mob, not by a pull of several mobs."
+   "Fixed: the Home page said \"The page could not be drawn\", and no tasks reached the game, when the best farm spot was a mob the app knows only from your own kills (no map of where it lives). Such a spot is now shown without coordinates and without a Map button."
   ]
  },
  "revoked": []
