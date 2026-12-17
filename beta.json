@@ -1,21 +1,21 @@
 {
  "format": 1,
  "channel": "beta",
- "issued": 1796253082,
+ "issued": 1797508904,
  "app": {
-  "version": "0.6.25",
-  "file": "app-0.6.25.wfd",
-  "sha256": "83bda6813510bc45c7567f06a8cb699914b9e13014fa83ee8f01d992516d5078",
-  "size": 7126497,
+  "version": "0.6.26",
+  "file": "app-0.6.26.wfd",
+  "sha256": "33cad6b5f91b97d0f92f5453f7712ec16529226b70d94868421fec3398455a0b",
+  "size": 7199596,
   "rollout": 1.0,
   "min_shell": 1,
   "notes": [
-   "A scan that failed half way no longer blocks every later scan until a /reload; the reason is said in the chat.",
-   "Pressing Full scan again within 15 minutes of a request no longer asks the server again (another request may only push the server's 15-minute window further); the chat says when to press again.",
-   "The app waits two minutes for the server's answer instead of one, and still takes a later answer while the auction house is open.",
-   "After a scan earlier in the session, a request that got no answer could save the old list again as a new scan. Fixed.",
-   "An empty answer from the server is now said in the chat.",
-   "New command /wfd scanlog: what happened to the last scans (request, answer, how many auctions, why it failed)."
+   "Every spec has a new ranked list, \"raid tier 1\": up to eleven items a slot from Hyjal Summit, the Barrow Deeps and Onyxia, each with its share of the first place. At level 60 the planner opens on it; lists you chose yourself stay.",
+   "Simulation sets were renewed: 55 sets instead of 36, with raid sets for hunters, mages, rogues, warriors and Retribution paladins, and first sets for Elemental shamans. Raid sets come first.",
+   "The item base grew to 7,867 items with the raid loot; the pre-raid lists and the lists by level were refreshed.",
+   "A list whose weapon takes both hands now offers its off-hands once you put a one-hander in the main hand.",
+   "Items from the new raids and dungeons show the right badge (raid or dungeon) with the boss.",
+   "Paladins and druids: a simulation set could show the items of another spec's set with the same name. Fixed; if you had such a set chosen, the planner goes back to the default list once."
   ]
  },
  "revoked": []
