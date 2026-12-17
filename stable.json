@@ -1,21 +1,23 @@
 {
  "format": 1,
  "channel": "stable",
- "issued": 1797508904,
+ "issued": 1797510681,
  "app": {
-  "version": "0.6.26",
-  "file": "app-0.6.26.wfd",
-  "sha256": "33cad6b5f91b97d0f92f5453f7712ec16529226b70d94868421fec3398455a0b",
-  "size": 7199596,
+  "version": "0.6.27",
+  "file": "app-0.6.27.wfd",
+  "sha256": "85d3252691968ebefdb7a3be424b8772f4616876ef783a29033257864cbdec8c",
+  "size": 7213807,
   "rollout": 1.0,
   "min_shell": 1,
   "notes": [
-   "Every spec has a new ranked list, \"raid tier 1\": up to eleven items a slot from Hyjal Summit, the Barrow Deeps and Onyxia, each with its share of the first place. At level 60 the planner opens on it; lists you chose yourself stay.",
-   "Simulation sets were renewed: 55 sets instead of 36, with raid sets for hunters, mages, rogues, warriors and Retribution paladins, and first sets for Elemental shamans. Raid sets come first.",
-   "The item base grew to 7,867 items with the raid loot; the pre-raid lists and the lists by level were refreshed.",
-   "A list whose weapon takes both hands now offers its off-hands once you put a one-hander in the main hand.",
-   "Items from the new raids and dungeons show the right badge (raid or dungeon) with the boss.",
-   "Paladins and druids: a simulation set could show the items of another spec's set with the same name. Fixed; if you had such a set chosen, the planner goes back to the default list once."
+   "The panel of a slot shows twice as many items at once: rows are dense, the tools sit in two lines.",
+   "Step to the slot before or after from the panel's bar, without closing it.",
+   "Every item is measured against the plan's item or against the one you wear now (\"vs worn\"); the item you wear is shown on top with a button to keep it in the plan.",
+   "Show only raid drops, dungeon drops, quests, crafts, reputation, vendors, PvP or drops, and only what your characters already hold. A narrow choice still fills the list from the whole item base.",
+   "Order the items as in the list, by score for your spec, or by item level.",
+   "On the page, every slot names what you wear there now; a slot with your own pick has a button back to the list's item.",
+   "When your own picks stand in place of the list's items, the page says how many. Before, switching to another list looked as if nothing had changed. One button brings the list back; your picks are kept as a set first, so nothing is lost.",
+   "Armour kinds are named in Russian (mail was shown as the mailbox word)."
   ]
  },
  "revoked": []
