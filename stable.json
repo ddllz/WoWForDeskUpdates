@@ -1,21 +1,16 @@
 {
  "format": 1,
  "channel": "stable",
- "issued": 1797711401,
+ "issued": 1797720959,
  "app": {
-  "version": "0.6.28",
-  "file": "app-0.6.28.wfd",
-  "sha256": "0399a644d0d1924f8a9005dbda9e4dbb44a737d4d56031ced9696d40801af8c6",
-  "size": 7345943,
+  "version": "0.6.29",
+  "file": "app-0.6.29.wfd",
+  "sha256": "2c3012540d7f4cf4b57501fde43e16974f2a2b673e8a768fbd389271606bcb07",
+  "size": 7360652,
   "rollout": 1.0,
   "min_shell": 1,
   "notes": [
-   "Intermediates are made, not bought: blasting powder from stone, bolts, tubes, bolts of cloth, leather from scraps. Their own skill points come first, and a batch covers what later steps use.",
-   "A merchant with two or three in stock is no longer a supply: Rough Blasting Powder, tubes and frameworks from an engineering supplier count at the auction house price or as something you make.",
-   "Once an intermediate gives no more points, the rest is bought when that is cheaper than making it with your time counted.",
-   "Recipes that are not in Forever are left out; reagents and yields are the ones the game shows (Rough Dynamite takes one powder, enchantments have their Forever reagents).",
-   "The way is chosen as a whole: fewer steps, no recipe taken for two points.",
-   "Products are counted as sold only for about two days of the realm's sales; the rest goes to a vendor (or is disenchanted, when the character has Enchanting). The plan shows what you buy, what the products bring back and the difference, for the whole plan and for every step."
+   "Legacy talents count in crafting: with Master Chef (a 50% chance of one more result from a cooking recipe) the program counts a cooking recipe as giving 1.5 on average for that character, in Make gold, Craft now, the recipe panel and the levelling plan. The addon (0.8.7) reads which Legacy talents each character has taken; open the game and type /reload once."
   ]
  },
  "revoked": []
