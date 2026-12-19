@@ -1,16 +1,16 @@
 {
  "format": 1,
  "channel": "beta",
- "issued": 1797720959,
+ "issued": 1797721945,
  "app": {
-  "version": "0.6.29",
-  "file": "app-0.6.29.wfd",
-  "sha256": "2c3012540d7f4cf4b57501fde43e16974f2a2b673e8a768fbd389271606bcb07",
-  "size": 7360652,
+  "version": "0.6.30",
+  "file": "app-0.6.30.wfd",
+  "sha256": "1f41e44bc63e96e1505a8bb57217e1c82041d630e726ed5a6bfedc455f21209a",
+  "size": 7360493,
   "rollout": 1.0,
   "min_shell": 1,
   "notes": [
-   "Legacy talents count in crafting: with Master Chef (a 50% chance of one more result from a cooking recipe) the program counts a cooking recipe as giving 1.5 on average for that character, in Make gold, Craft now, the recipe panel and the levelling plan. The addon (0.8.7) reads which Legacy talents each character has taken; open the game and type /reload once."
+   "Master Chef counts by its rank: each rank is a 10% chance of one more result (5/5: 1.5 on average, 1/5: 1.1). 0.6.29 counted any rank as the full talent."
   ]
  },
  "revoked": []
