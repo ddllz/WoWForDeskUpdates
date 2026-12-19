@@ -1,23 +1,21 @@
 {
  "format": 1,
  "channel": "stable",
- "issued": 1797510681,
+ "issued": 1797711401,
  "app": {
-  "version": "0.6.27",
-  "file": "app-0.6.27.wfd",
-  "sha256": "85d3252691968ebefdb7a3be424b8772f4616876ef783a29033257864cbdec8c",
-  "size": 7213807,
+  "version": "0.6.28",
+  "file": "app-0.6.28.wfd",
+  "sha256": "0399a644d0d1924f8a9005dbda9e4dbb44a737d4d56031ced9696d40801af8c6",
+  "size": 7345943,
   "rollout": 1.0,
   "min_shell": 1,
   "notes": [
-   "The panel of a slot shows twice as many items at once: rows are dense, the tools sit in two lines.",
-   "Step to the slot before or after from the panel's bar, without closing it.",
-   "Every item is measured against the plan's item or against the one you wear now (\"vs worn\"); the item you wear is shown on top with a button to keep it in the plan.",
-   "Show only raid drops, dungeon drops, quests, crafts, reputation, vendors, PvP or drops, and only what your characters already hold. A narrow choice still fills the list from the whole item base.",
-   "Order the items as in the list, by score for your spec, or by item level.",
-   "On the page, every slot names what you wear there now; a slot with your own pick has a button back to the list's item.",
-   "When your own picks stand in place of the list's items, the page says how many. Before, switching to another list looked as if nothing had changed. One button brings the list back; your picks are kept as a set first, so nothing is lost.",
-   "Armour kinds are named in Russian (mail was shown as the mailbox word)."
+   "Intermediates are made, not bought: blasting powder from stone, bolts, tubes, bolts of cloth, leather from scraps. Their own skill points come first, and a batch covers what later steps use.",
+   "A merchant with two or three in stock is no longer a supply: Rough Blasting Powder, tubes and frameworks from an engineering supplier count at the auction house price or as something you make.",
+   "Once an intermediate gives no more points, the rest is bought when that is cheaper than making it with your time counted.",
+   "Recipes that are not in Forever are left out; reagents and yields are the ones the game shows (Rough Dynamite takes one powder, enchantments have their Forever reagents).",
+   "The way is chosen as a whole: fewer steps, no recipe taken for two points.",
+   "Products are counted as sold only for about two days of the realm's sales; the rest goes to a vendor (or is disenchanted, when the character has Enchanting). The plan shows what you buy, what the products bring back and the difference, for the whole plan and for every step."
   ]
  },
  "revoked": []
